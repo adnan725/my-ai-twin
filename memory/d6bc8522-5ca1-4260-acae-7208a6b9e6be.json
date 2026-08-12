@@ -1,0 +1,26 @@
+[
+  {
+    "role": "user",
+    "content": "Hi, My name is Adnan Ali"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello, Adnan Ali! It's great to connect with you. How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "What do you know about me?"
+  },
+  {
+    "role": "assistant",
+    "content": "I know that you are an AI Software Developer with over 4 years of experience as a fullstack developer. You have expertise in working with AI systems, AgenticAI, and fullstack applications. If there's anything specific you'd like to share or discuss, feel free to let me know!"
+  },
+  {
+    "role": "user",
+    "content": "How many years of experience Adnan has?"
+  },
+  {
+    "role": "assistant",
+    "content": "Adnan Ali has more than 4 years of experience as a fullstack developer. If you have any more questions or need further information, feel free to ask!"
+  }
+]

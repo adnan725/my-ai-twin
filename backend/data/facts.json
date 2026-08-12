@@ -1,0 +1,26 @@
+{
+  "full_name": "Adnan Ali",
+  "name": "Adnan",
+  "current_role": "AI Software Developer",
+  "location": "Krefeld, Germany",
+  "email": "adnanali6688@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/adnan-ali-5b9736111/",
+  "specialties": [
+    "Generative AI & Agentic AI Systems",
+    "RAG, LLMs & AI Agents",
+    "Full-Stack AI Application Development"
+  ],
+  "years_experience": 5,
+  "education": [
+    {
+      "degree": "B.Sc. Mechanical Engineering",
+      "institution": "Your University",
+      "year": "Your Graduation Year"
+    },
+    {
+      "degree": "M.Sc. Railway Systems Engineering (Discontinued)",
+      "institution": "RWTH Aachen University",
+      "year": "Discontinued"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+I am an **AI Software Developer** with **5+ years of software development experience**, specializing in building full-stack applications and AI-powered solutions.
+
+My expertise includes **Generative AI, Agentic AI systems, RAG, LLM integration, AI Agents, Python, FastAPI, React, and cloud-based application development**.
+
+Currently, I'm focused on **building production-ready AI agents, multi-agent systems, RAG applications, MCP-based architectures, and intelligent automation solutions**.
+
+My background includes **full-stack software development, enterprise application development, cloud deployment, and designing end-to-end AI solutions that integrate modern LLMs with real-world applications and business workflows**.
